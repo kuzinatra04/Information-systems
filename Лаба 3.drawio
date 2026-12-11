@@ -1,0 +1,114 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="zp8WggRWy2XkO9w6pjog">
+    <mxGraphModel dx="1875" dy="1316" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-1" parent="1" style="points=[[0.145,0.145,0],[0.5,0,0],[0.855,0.145,0],[1,0.5,0],[0.855,0.855,0],[0.5,1,0],[0.145,0.855,0],[0,0.5,0]];shape=mxgraph.bpmn.event;html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;align=center;perimeter=ellipsePerimeter;outlineConnect=0;aspect=fixed;outline=standard;symbol=message;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="50" width="50" x="60" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-4" parent="1" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;" value="&lt;span lang=&quot;RU&quot; style=&quot;line-height: 107%; font-family: Verdana, sans-serif; color: black; background: white;&quot;&gt;&lt;font&gt;Проверка наличия&lt;br&gt;заказанных товаров на складе&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="230" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-5" edge="1" parent="1" source="QlRGUn_svQp06Oy1HSPF-1" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="QlRGUn_svQp06Oy1HSPF-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="430" y="430" as="sourcePoint" />
+            <mxPoint x="480" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-6" parent="1" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;" value="&lt;span lang=&quot;RU&quot; style=&quot;line-height: 107%; font-family: Verdana, sans-serif; color: black; background: white;&quot;&gt;&lt;font&gt;Уточнение точной даты&lt;br/&gt;поставки&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="230" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-7" parent="1" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;" value="&lt;span lang=&quot;RU&quot; style=&quot;line-height: 107%; font-family: Verdana, sans-serif; color: black; background: white;&quot;&gt;&lt;font&gt;Проверка корректности&lt;br&gt;заполненных данных пользователем&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="470" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-8" edge="1" parent="1" source="QlRGUn_svQp06Oy1HSPF-4" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="QlRGUn_svQp06Oy1HSPF-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="430" y="420" as="sourcePoint" />
+            <mxPoint x="480" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-9" edge="1" parent="1" source="QlRGUn_svQp06Oy1HSPF-4" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="QlRGUn_svQp06Oy1HSPF-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="280" y="210" as="sourcePoint" />
+            <mxPoint x="330" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="60" x="232" y="213" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=13;fontColor=#1B1F24;" value="Да" vertex="1">
+          <mxGeometry height="30" width="60" x="380" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-20" parent="1" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;arcSize=10;taskMarker=abstract;outline=none;symbol=general;bpmnShapeType=subprocess;isLoopSub=0;verticalAlign=top;align=center;spacingLeft=5;html=1;whiteSpace=wrap;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: light-dark(white, rgb(18, 18, 18)); color: light-dark(black, rgb(237, 237, 237)); font-family: Verdana, sans-serif;&quot;&gt;Связаться с поставщиком,&lt;br/&gt;запросить точные сроки отправки&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="230" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-22" parent="1" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;" value="&lt;span lang=&quot;RU&quot; style=&quot;line-height: 107%; font-family: Verdana, sans-serif; color: black; background: white;&quot;&gt;&lt;font&gt;Подобрать альтернативные&lt;br/&gt;варианты товаров, которые есть в наличии и можно предложить, как замену&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="90" width="160" x="210" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-31" edge="1" parent="1" source="QlRGUn_svQp06Oy1HSPF-23" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="QlRGUn_svQp06Oy1HSPF-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-23" parent="1" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;taskMarker=abstract;" value="&lt;span lang=&quot;RU&quot; style=&quot;line-height: 107%; font-family: Verdana, sans-serif; color: black; background: white;&quot;&gt;&lt;font&gt;Проверка корректности&lt;br/&gt;заполненных данных пользователя&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="230" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-24" edge="1" parent="1" source="QlRGUn_svQp06Oy1HSPF-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="QlRGUn_svQp06Oy1HSPF-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-25" edge="1" parent="1" source="QlRGUn_svQp06Oy1HSPF-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="QlRGUn_svQp06Oy1HSPF-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-26" edge="1" parent="1" source="QlRGUn_svQp06Oy1HSPF-22" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="QlRGUn_svQp06Oy1HSPF-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-35" edge="1" parent="1" source="QlRGUn_svQp06Oy1HSPF-30" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="890.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-30" parent="1" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;bpmnShapeType=call;verticalAlign=top;align=center;spacingLeft=5;" value="&lt;span lang=&quot;RU&quot; style=&quot;line-height: 107%; font-family: Verdana, sans-serif; color: black; background: white;&quot;&gt;&lt;font&gt;Связаться по телефону и&lt;br/&gt;обсудить детали доставки. обсудить сроки доставки.&lt;/font&gt;&lt;/span&gt;&lt;div&gt;&lt;span lang=&quot;RU&quot; style=&quot;line-height: 107%; font-family: Verdana, sans-serif; color: black; background: white;&quot;&gt;&lt;font&gt;Если сроки не устроят предложить альтернативные варианты&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="180" x="200" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-48" edge="1" parent="1" source="QlRGUn_svQp06Oy1HSPF-32" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="QlRGUn_svQp06Oy1HSPF-43" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-32" parent="1" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];shape=mxgraph.bpmn.task2;whiteSpace=wrap;rectStyle=rounded;size=10;html=1;container=1;expand=0;collapsible=0;bpmnShapeType=call;verticalAlign=top;align=center;spacingLeft=5;" value="&lt;font face=&quot;Verdana, sans&quot;&gt;Связаться с клиентом, уточнить адрес доставки и детали заказа&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="180" x="440" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-33" edge="1" parent="1" source="QlRGUn_svQp06Oy1HSPF-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="QlRGUn_svQp06Oy1HSPF-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-43" parent="1" style="shape=message;html=1;html=1;outlineConnect=0;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;labelPerimeter=1;strokeWidth=1;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="40" width="60" x="690" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-50" edge="1" parent="1" source="QlRGUn_svQp06Oy1HSPF-47" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="QlRGUn_svQp06Oy1HSPF-49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-47" parent="1" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.5,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.5,0]];shape=mxgraph.bpmn.task2;part=1;taskMarker=abstract;rectStyle=square;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Verdana&quot;&gt;Клиент согласен на заказ&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="120" x="470" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-49" parent="1" style="shape=message;html=1;html=1;outlineConnect=0;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;labelPerimeter=1;strokeWidth=1;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="40" width="60" x="690" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Да" vertex="1">
+          <mxGeometry height="30" width="60" x="610" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-52" parent="1" style="points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.5,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.5,0]];shape=mxgraph.bpmn.task2;part=1;taskMarker=abstract;rectStyle=square;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Verdana&quot;&gt;Принести извинения, предложить получить уведомление при поступлении товара в наличие&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="220" x="420" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-53" edge="1" parent="1" source="QlRGUn_svQp06Oy1HSPF-47" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="QlRGUn_svQp06Oy1HSPF-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="60" x="530" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Передача заказа в службу снабжения" vertex="1">
+          <mxGeometry height="30" width="110" x="665" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="QlRGUn_svQp06Oy1HSPF-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Передача заказа в службу снабжения" vertex="1">
+          <mxGeometry height="30" width="110" x="665" y="920" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
